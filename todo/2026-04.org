@@ -1,0 +1,11 @@
+* TODO Proyecto de Inteligencia de negocios
+  SCHEDULED: <2026-04-27 Mon> DEADLINE: <2026-05-18 Mon>
+
+- [ ] Proyecto por definir en equipo hay que llevar la exposicion acerca de que trata el proyecto y presentarlo en clase 
+ [2026-04-25 Sat]
+- [ ] Presentar la exposicion final acerca del proyecto imagino que con base a lo aprendido durante las practicas y el como
+    integrarlo en el programa en este caso es SGAE
+* TODO Practica del profe hershchell
+ [2026-04-25 Sat]
+* TODO Protocolo  de la maestra alejandra
+ [2026-04-26 Sun]
